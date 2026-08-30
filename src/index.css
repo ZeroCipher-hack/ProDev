@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #05050a;
+    background-image: 
+      radial-gradient(at 0% 0%, rgba(124, 92, 252, 0.15) 0px, transparent 50%),
+      radial-gradient(at 100% 50%, rgba(0, 240, 255, 0.1) 0px, transparent 50%),
+      radial-gradient(at 50% 100%, rgba(13, 13, 31, 0.8) 0px, transparent 50%);
+    background-attachment: fixed;
+  }
+}
+
+/* Custom noise overlay simulation */
+.bg-noise {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #05050a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1f1f3a;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #7C5CFC;
+}
+
+/* Glassmorphism helpers */
+.glass-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-card-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-card-hover:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(124, 92, 252, 0.4);
+  box-shadow: 0 10px 30px -10px rgba(124, 92, 252, 0.3);
+}
+
+.glow-text {
+  text-shadow: 0 0 20px rgba(124, 92, 252, 0.6);
+}
+
+.glow-text-cyan {
+  text-shadow: 0 0 20px rgba(0, 240, 255, 0.6);
+}
+
+/* Dashed line animated background for process section */
+@keyframes dash {
+  to {
+    stroke-dashoffset: -40;
+  }
+}
+
+.animate-dash {
+  stroke-dasharray: 8, 8;
+  animation: dash 3s linear infinite;
+}
